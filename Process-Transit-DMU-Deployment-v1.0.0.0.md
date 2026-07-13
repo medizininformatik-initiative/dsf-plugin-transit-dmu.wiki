@@ -22,7 +22,7 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 
 ## Configuration
 
-- The configuration of the store-controller process is described [here](Process-Transit-Store_controller-Configuration-v1.0.0.0).
+- The configuration of the store-controller process is described [here](https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller/wiki/Process-Transit-Store-Controller-Configuration-v1.0.x.x).
 
 
 ## Preparations & Starting the Store Controller Process
