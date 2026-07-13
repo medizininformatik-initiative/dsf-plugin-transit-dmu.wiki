@@ -127,14 +127,6 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Description:** The base address of the DMS ProjectFile FHIR server to read/store FHIR resources
 - **Example:** `http://foo.bar/fhir`
 
-
-### EU_DATAMANAGEMENTUNIT_TRANSIT_PROJECTFILE_FHIR_SERVER_BASE_URL
-- **Property:** eu.datamanagementunit.transit.projectfile.fhir.server.base.url
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the DMS FHIR server to read/store FHIR resources
-- **Example:** `http://foo.bar/fhir`
-
 ## DMS Optional
 
 ### EU_DATAMANAGEMENTUNIT_TRANSIT_PROJECTFILE_FHIR_SERVER_BASICAUTH_PASSWORD or EU_DATAMANAGEMENTUNIT_TRANSIT_PROJECTFILE_FHIR_SERVER_BASICAUTH_PASSWORD_FILE
