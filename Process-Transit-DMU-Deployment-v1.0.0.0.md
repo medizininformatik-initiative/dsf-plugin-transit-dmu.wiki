@@ -2,7 +2,7 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 
 ## Prerequisites
 
-- A DSF installation of version 1.1.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/old-versions.html).
+- A DSF installation of version 1.1.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/v1.9.0/install.html).
 
 
 ## Deployment
