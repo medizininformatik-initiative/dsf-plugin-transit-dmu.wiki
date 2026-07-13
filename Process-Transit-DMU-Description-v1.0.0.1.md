@@ -22,12 +22,12 @@ Data can be reached by a Researcher. This process performs the following steps:
 - Request the Fhir Store controller process for the creation of a Fhir Store specific to
   the Project.
 - Wait for the answer from the store controller with the Fhir Store URL.
-- Process received data by the Data Sharing Merge Process, Pseudonymised it using GPAS. 
-- Store the results in the Specific Fhir Store for this Project.
-- Merge the processed resources to a final project result when a request was received by the Merge Process from the HRP.
-- Store the Merge data in the public facing Nginx Server and get the related URL.
-- Update the related QuestionnaireResponse with the created URL.
-- Archive the data.
+- Process receives data from the Data Sharing Merge Process and pseudonymises it using GPAS. 
+- The results are stored in the priect specific Fhir-Store.
+- After receiving a request by the Merge-Process from the HRP, the collected resources are merged.
+- The merged data is stored in the public facing Nginx-Server and a download URL is generated.
+- Update the related QuestionnaireResponse with the created Download-URL.
+- The project-data is archived.
 - Manually indicate if the Fhir Store should be deleted.
 
 ## Transit DMU: Transit Trigger
