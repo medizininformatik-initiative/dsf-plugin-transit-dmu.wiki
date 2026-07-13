@@ -91,7 +91,7 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Description:** The base address of the DMS ProjectFile FHIR server to read/store FHIR resources
 - **Example:** `http://foo.bar/fhir`
 
-## Mandatory for Kubernetes
+## DMS Mandatory for Kubernetes
 
 ### EU_DATAMANAGEMENTUNIT_STORE_KUBERNETES
 - **Property:** eu.datamanagementunit.store.kubernetes
