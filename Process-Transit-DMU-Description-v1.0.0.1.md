@@ -4,7 +4,7 @@ The infrastructure and communication messages on which the process is based can 
 The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
 *** Notice: The current version of the process was designed to work in the NUM Kubernetes Environment. 
-The Process depends also on the Fhir Store Controller for the creation of Hapi Fhir Servers. ***
+The Process also depends on the Fhir Store Controller for the creation of Hapi Fhir Servers. ***
 
 ## Transit DMU: 
 
