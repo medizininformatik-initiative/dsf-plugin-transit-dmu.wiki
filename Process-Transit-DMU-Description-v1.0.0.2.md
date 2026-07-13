@@ -12,7 +12,7 @@ The Transit DMU Process is used at a DMS to prepare a Merged Bundle of data and 
 Data can be reached by a Researcher. This process performs the following steps:
 
 <picture>
-  <source srcset="figures/transit_v1.0.0.1.png">
+  <source srcset="figures/transit_v1.0.0.2.png">
   <img alt="Store-Controller: Process Figure" src="figures/transit.png">
 </picture>
 
@@ -36,7 +36,7 @@ The Transit DMU: Transit Trigger Process is used at a DMS to periodically check 
 This process performs the following steps:
 
 <picture>
-  <source srcset="figures/transit-trigger_v1.0.0.1.png">
+  <source srcset="figures/transit-trigger_v1.0.0.2.png">
   <img alt="Store-Controller: Process Figure" src="figures/transit-trigger.png">
 </picture>
 
