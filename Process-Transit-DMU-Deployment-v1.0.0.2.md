@@ -27,4 +27,4 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 
 ## Preparations & Starting the Store Controller Process
 
-- How to prepare the DMS Kubernetes Environment before starting the Transit process at a DMS is described [here](Process-Transit-DMU-Start-v1.0.x.x).
+- How to prepare the DMS Kubernetes Environment before starting the Transit process at a DMS is described [here](Process-Transit-DMU-Start-v1.0.0.2).
