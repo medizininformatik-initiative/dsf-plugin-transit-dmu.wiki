@@ -11,46 +11,6 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Example:** `/data`
 
 
-### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_DATABASE
-- **Property:** eu.datamanagementunit.transit.filestorage.postgres.database
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the DMS file storage Postgres server
-- **Example:** `http://foo.bar`
-
-
-### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_PASSWORD or EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_PASSWORD_FILE
-- **Property:** eu.datamanagementunit.transit.filestorage.postgres.password
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The password of the DMS file storage Postgres server
-- **Example:** `http://foo.bar/fhir`
-
-
-### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_SCHEMA
-- **Property:** eu.datamanagementunit.transit.filestorage.postgres.schema
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The schema of the DMS file storage Postgres server
-- **Example:** `schema`
-
-
-### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_URL
-- **Property:** eu.datamanagementunit.transit.filestorage.postgres.url
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the File Storage
-- **Example:** `http://foo.bar/fhir`
-
-
-### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_USERNAME
-- **Property:** eu.datamanagementunit.transit.filestorage.postgres.username
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The usernmae of the DMS file storage Postgres server
-- **Example:** `max.mustermann`
-
-
 ### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_URL
 - **Property:** eu.datamanagementunit.transit.filestorage.url
 - **Required:** Yes
@@ -91,6 +51,7 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Description:** The base address of the DMS ProjectFile FHIR server to read/store FHIR resources
 - **Example:** `http://foo.bar/fhir`
 
+
 ## DMS Mandatory for Kubernetes
 
 ### EU_DATAMANAGEMENTUNIT_STORE_KUBERNETES
@@ -100,29 +61,33 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Description:** Descripes if dsf is deployed to kubernetes
 - **Example:** `false`
 
+
 ### EU_DATAMANAGEMENTUNIT_STORE_GIT_URL
 - **Property:** eu.datamanagementunit.store.git.url
-- **Required:** if deployed to Kubernetes
+- **Required:** if eu.datamanagementunit.store.kubernetes = true
 - **Processes:** datamanagementuniteu_transit
 - **Description:** The base address of the Git Repository
 - **Example:** `http://foo.bar.git`
 
+
 ### EU_DATAMANAGEMENTUNIT_STORE_GIT_BRANCH
 - **Property:** eu.datamanagementunit.store.git.branch
-- **Required:** if deployed to Kubernetes
+- **Required:** if eu.datamanagementunit.store.kubernetes = true
 - **Processes:** datamanagementuniteu_transit
 - **Description:** The branch of the git repository
 - **Example:** `main`
 
+
 ### EU_DATAMANAGEMENTUNIT_STORE_GIT_CREDENTIALS
 - **Property:** eu.datamanagementunit.store.git.credentials
-- **Required:** if deployed to Kubernetes
+- **Required:** if eu.datamanagementunit.store.kubernetes = true
 - **Processes:** datamanagementuniteu_transit
 - **Description:** The password of the git repository
 
+
 ### EU_DATAMANAGEMENTUNIT_STORE_GIT_USERNAME
 - **Property:** eu.datamanagementunit.store.git.username
-- **Required:** if deployed to Kubernetes
+- **Required:** if eu.datamanagementunit.store.kubernetes = true
 - **Processes:** datamanagementuniteu_transit
 - **Description:** The user to connecto to the Git Repository
 - **Example:** `max.mustermann`
@@ -130,10 +95,60 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 
 ### EU_DATAMANAGEMENTUNIT_STORE_HOSTNAME
 - **Property:** eu.datamanagementunit.store.hostname
-- **Required:** if deployed to Kubernetes
+- **Required:** if eu.datamanagementunit.store.kubernetes = true
 - **Processes:** datamanagementuniteu_transit
 - **Description:** The base address of the Fhir Stores
 - **Example:** `http://foo.bar`
+
+## DMS Mandatory if a Postgress-Server is used to manage download permissions
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_SETACCESSLIST
+- **Property:** eu.datamanagementunit.transit.filestorage.setaccesslist
+- **Required:** if a Postgress-Server is used to manage download permissions
+- **Processes:** datamanagementuniteu_transit
+- **Description:** Determines if an Access-List is created for downloading files (in postgreSQL)
+- **Example:** `false`
+
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_DATABASE
+- **Property:** eu.datamanagementunit.transit.filestorage.postgres.database
+- **Required:** if eu.datamanagementunit.transit.filestorage.setaccesslist = true
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The base address of the DMS file storage Postgres server
+- **Example:** `http://foo.bar`
+
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_PASSWORD or EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_PASSWORD_FILE
+- **Property:** eu.datamanagementunit.transit.filestorage.postgres.password
+- **Required:** if eu.datamanagementunit.transit.filestorage.setaccesslist = true
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The password of the DMS file storage Postgres server
+- **Example:** `http://foo.bar/fhir`
+
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_SCHEMA
+- **Property:** eu.datamanagementunit.transit.filestorage.postgres.schema
+- **Required:** if eu.datamanagementunit.transit.filestorage.setaccesslist = true
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The schema of the DMS file storage Postgres server
+- **Example:** `schema`
+
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_URL
+- **Property:** eu.datamanagementunit.transit.filestorage.postgres.url
+- **Required:** if eu.datamanagementunit.transit.filestorage.setaccesslist = true
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The base address of the File Storage
+- **Example:** `http://foo.bar/fhir`
+
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_POSTGRES_USERNAME
+- **Property:** eu.datamanagementunit.transit.filestorage.postgres.username
+- **Required:** if eu.datamanagementunit.transit.filestorage.setaccesslist = true
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The usernmae of the DMS file storage Postgres server
+- **Example:** `max.mustermann`
+
 
 ## DMS Optional
 
