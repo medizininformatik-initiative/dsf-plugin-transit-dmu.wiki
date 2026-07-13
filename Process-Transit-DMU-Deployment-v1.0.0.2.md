@@ -3,6 +3,8 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 ## Prerequisites
 
 - A DSF installation of version 2.0.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/latest/install.html).
+- MII Process Data Sharing v1.1.0.0 can be found [here](https://github.com/medizininformatik-initiative/mii-process-data-sharing/releases#release-v1.1.0.0)
+- gPAS 2024.3.0 can be found [here](https://hub.docker.com/r/mosaicgreifswald/gpas?tag=2024.3.0)
 
 
 ## Deployment
