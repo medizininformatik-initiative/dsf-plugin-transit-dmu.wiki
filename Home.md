@@ -6,7 +6,6 @@
 - [Process Configuration](Process-Transit-DMU-Configuration-v1.0.0.1)
 - [Process Preparation & Start](Process-Transit-DMU-Start-v1.0.0.1)
 
-# MII Process Transit Dmu
 ## v1.0.0.0 (DSF v1.6)
 
 - [Process Description](Process-Transit-DMU-Description-v1.0.0.0)
