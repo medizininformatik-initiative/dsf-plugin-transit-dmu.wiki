@@ -36,20 +36,13 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Example:** `http://foo.bar/fhir`
 
 
-### EU_DATAMANAGEMENTUNIT_TRANSIT_PROJECTFILE_FHIR_DATALOGGINGENABLED
-- **Property:** eu.datamanagementunit.transit.projectfile.fhir.dataLoggingEnabled
-- **Required:** No
-- **Processes:** datamanagementuniteu_transit
-- **Description:** To enable debug logging of FHIR resources set to `true`
-- **Default:** `false`
-
-
-### EU_DATAMANAGEMENTUNIT_TRANSIT_PROJECTFILE_FHIR_SERVER_BASE_URL
-- **Property:** eu.datamanagementunit.transit.projectfile.fhir.server.base.url
+### DEV_DSF_BPE_FHIR_CLIENT_CONNECTIONS_CONFIG
+- **Property:** dev.dsf.bpe.fhir.client.connections.config
 - **Required:** Yes
 - **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the DMS ProjectFile FHIR server to read/store FHIR resources
-- **Example:** `http://foo.bar/fhir`
+- **Description:** The id and base address of the DMS ProjectFile FHIR server to read/store FHIR resources
+- **Example:** `projectfile:
+                  base-url: {{.Values.appConfig.projectsURL }}`
 
 
 ## DMS Mandatory for Kubernetes
