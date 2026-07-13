@@ -3,42 +3,6 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 
 ## DMS Mandatory
 
-### EU_DATAMANAGEMENTUNIT_STORE_GIT_URL
-- **Property:** eu.datamanagementunit.store.git.url
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the Git Repository
-- **Example:** `http://foo.bar.git`
-
-### EU_DATAMANAGEMENTUNIT_STORE_GIT_BRANCH
-- **Property:** eu.datamanagementunit.store.git.branch
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The branch of the git repository
-- **Example:** `main`
-
-### EU_DATAMANAGEMENTUNIT_STORE_GIT_CREDENTIALS
-- **Property:** eu.datamanagementunit.store.git.credentials
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The password of the git repository
-
-### EU_DATAMANAGEMENTUNIT_STORE_GIT_USERNAME
-- **Property:** eu.datamanagementunit.store.git.username
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The user to connecto to the Git Repository
-- **Example:** `max.mustermann`
-
-
-### EU_DATAMANAGEMENTUNIT_STORE_HOSTNAME
-- **Property:** eu.datamanagementunit.store.hostname
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the Fhir Stores
-- **Example:** `http://foo.bar`
-
-
 ### EU_DATAMANAGEMENTUNIT_TRANSIT_FILESTORAGE_PATH
 - **Property:** eu.datamanagementunit.transit.filestorage.path
 - **Required:** Yes
@@ -126,6 +90,50 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Processes:** datamanagementuniteu_transit
 - **Description:** The base address of the DMS ProjectFile FHIR server to read/store FHIR resources
 - **Example:** `http://foo.bar/fhir`
+
+## Mandatory for Kubernetes
+
+### EU_DATAMANAGEMENTUNIT_STORE_KUBERNETES
+- **Property:** eu.datamanagementunit.store.kubernetes
+- **Required:** if deployed to Kubernetes
+- **Processes:** datamanagementuniteu_transit
+- **Description:** Descripes if dsf is deployed to kubernetes
+- **Example:** `false`
+
+### EU_DATAMANAGEMENTUNIT_STORE_GIT_URL
+- **Property:** eu.datamanagementunit.store.git.url
+- **Required:** if deployed to Kubernetes
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The base address of the Git Repository
+- **Example:** `http://foo.bar.git`
+
+### EU_DATAMANAGEMENTUNIT_STORE_GIT_BRANCH
+- **Property:** eu.datamanagementunit.store.git.branch
+- **Required:** if deployed to Kubernetes
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The branch of the git repository
+- **Example:** `main`
+
+### EU_DATAMANAGEMENTUNIT_STORE_GIT_CREDENTIALS
+- **Property:** eu.datamanagementunit.store.git.credentials
+- **Required:** if deployed to Kubernetes
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The password of the git repository
+
+### EU_DATAMANAGEMENTUNIT_STORE_GIT_USERNAME
+- **Property:** eu.datamanagementunit.store.git.username
+- **Required:** if deployed to Kubernetes
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The user to connecto to the Git Repository
+- **Example:** `max.mustermann`
+
+
+### EU_DATAMANAGEMENTUNIT_STORE_HOSTNAME
+- **Property:** eu.datamanagementunit.store.hostname
+- **Required:** if deployed to Kubernetes
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The base address of the Fhir Stores
+- **Example:** `http://foo.bar`
 
 ## DMS Optional
 
