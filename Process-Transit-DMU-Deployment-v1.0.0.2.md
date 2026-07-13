@@ -10,14 +10,14 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 - Add the [mii-transit-dmst-1.0.0.2.jar ](https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu/releases/download/v1.0.0.2/mii-transit-dmst-1.0.0.2.jar) to the DSF BPE folder `/opt/bpe/process`:
 
   ```
-   wget https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu/releases/download/v1.0.0/mii-transit-dmst-1.0.0.1.jar 
+   wget https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu/releases/download/v1.0.0.2/mii-transit-dmst-1.0.0.2.jar 
   ```
 
 - Make sure the process is readable by the bpe user or group, for example by executing:
 
     ```
-    sudo chmod 440 mii-transit-dmst-1.0.0.1.jar 
-    sudo chown root:bpe mii-transit-dmst-1.0.0.1.jar 
+    sudo chmod 440 mii-transit-dmst-1.0.0.2.jar 
+    sudo chown root:bpe mii-transit-dmst-1.0.0.2.jar 
     ```
 
 ## Configuration
