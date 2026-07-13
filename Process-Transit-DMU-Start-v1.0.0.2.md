@@ -10,8 +10,7 @@ the Kubernetes Helm Chart before triggering a  process at a DMS. The following n
 It is important to differentiate between the *DSF FHIR server*, the *DMS FHIR stores*, the *Project File FHIR server* 
 and *File Storage*. 
 - The DSF FHIR server contains all FHIR resources of the DSF needed for process flow 
-- The DMS FHIR stores are Project specific stores that hold the actual data sent by DICS that contains the FHIR 
-resources (i.e. the actual data)
+- The DMS FHIR stores are project-specific stores that hold the actual data sent by DICs that contains the FHIR-Resources (i.e. the actual data)
 - The Project File FHIR Server stores the metadata of each Project that was processed by Transit DMU
 - The File Storage server containes the Data that is provided to the Researchers
  
