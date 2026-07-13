@@ -35,7 +35,7 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Property:** eu.datamanagementunit.store.hostname
 - **Required:** Yes
 - **Processes:** datamanagementuniteu_transit
-- **Description:** The base address of the Fhir Sotres
+- **Description:** The base address of the Fhir Stores
 - **Example:** `http://foo.bar`
 
 
