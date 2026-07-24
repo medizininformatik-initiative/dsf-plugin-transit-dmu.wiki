@@ -208,7 +208,7 @@ appConfig:
   postgresqlPassword: {Postgresql Password}
   organization:
     type: DMS
-    identifier: {Organization_Identifier} transit.isst.fraunhofer.de
+    identifier: {Organization_Identifier}
     fullUrl: {fullURL of the Organization FHIR-Resource}
     thumbprint: {Certificate Thumprint}
   endpoint:
