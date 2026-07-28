@@ -1,7 +1,9 @@
 # MII Process Transit Dmu
 
+<!--
 ## Quick Start Guide (Work in progress)
 - [Quick Start Guide](Quick-Start-Guide)
+-->
 
 ## v1.0.0.2 (DSF v2.1)
 
