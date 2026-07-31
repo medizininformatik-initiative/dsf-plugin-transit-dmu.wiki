@@ -5,6 +5,7 @@
 ## Requiered Pods for Kubernetes-Deployment
 ### DSF (2.1)<br>
 
+<!--
 File-Structure for Helm-Charts:
 ```text
 dms-fhir/
@@ -238,6 +239,7 @@ name: dms-fhir
 version: 0.0.1
 ```
 </details>
+-->
 
 ### gPAS (2024.3.0)
 ### Fhir-Server for Inbox (needed for mii-process-data-sharing)
