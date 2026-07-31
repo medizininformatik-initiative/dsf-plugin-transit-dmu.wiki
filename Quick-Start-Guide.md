@@ -1,5 +1,3 @@
-**!!! Work in Progress !!!**
-
 # Quick Start Guide
 
 ## Prerequisites
