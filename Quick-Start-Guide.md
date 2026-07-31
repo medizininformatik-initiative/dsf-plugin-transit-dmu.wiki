@@ -3,9 +3,16 @@
 # Quick Start Guide
 
 ## Prerequisites
-### DSF (2.1)<br>
+
+- A DSF installation of version 2.0.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/latest/install.html).
+- MII Process Data Sharing version 1.1.0.0 can be found [here](https://github.com/medizininformatik-initiative/mii-process-data-sharing/releases#release-v1.1.0.0)
+- gPAS version 2024.3.0 can be found [here](https://hub.docker.com/r/mosaicgreifswald/gpas?tag=2024.3.0)
+- Fhir-Server for Inbox (needed for mii-process-data-sharing)
+- Fhir-Server for Projektfile (Metadata for Projekts)
 
 <!--
+### DSF (2.1)<br>
+
 File-Structure for Helm-Charts:
 ```text
 dms-fhir/
@@ -239,13 +246,14 @@ name: dms-fhir
 version: 0.0.1
 ```
 </details>
--->
+
 
 ### gPAS (2024.3.0)
 ### Fhir-Server for Inbox (needed for mii-process-data-sharing)
 ### Fhir-Server for Projektfile (Metadata for Projekts)
 
 ## Requiered Images for Docker-Deployment
+-->
 
 ## Deploy Processes
 Three processes have to be deployed in DSF for the dsf-plugin-transit-dmu to work.
