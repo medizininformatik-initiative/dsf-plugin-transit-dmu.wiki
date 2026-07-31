@@ -19,15 +19,6 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 - **Example:** `http://nginx.bar`
 
 
-### EU_DATAMANAGEMENTUNIT_TRANSIT_GPAS_PSN_LENGTH
-- **Property:** eu.datamanagementunit.transit.gpas.psn.length
-- **Required:** Yes
-- **Processes:** datamanagementuniteu_transit
-- **Description:** The length of the pseudonym
-- **Example:** `5`
-- **Default:** `5`
-
-
 ### EU_DATAMANAGEMENTUNIT_TRANSIT_GPAS_URL
 - **Property:** eu.datamanagementunit.transit.gpas.url
 - **Required:** Yes
@@ -49,6 +40,15 @@ Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` fil
 
 
 ## DMS Mandatory for Kubernetes
+
+### EU_DATAMANAGEMENTUNIT_TRANSIT_GPAS_PSN_LENGTH
+- **Property:** eu.datamanagementunit.transit.gpas.psn.length
+- **Required:** No
+- **Processes:** datamanagementuniteu_transit
+- **Description:** The length of the pseudonym
+- **Example:** `5`
+- **Default:** `5`
+
 
 ### EU_DATAMANAGEMENTUNIT_STORE_KUBERNETES
 - **Property:** eu.datamanagementunit.store.kubernetes
