@@ -255,7 +255,7 @@ version: 0.0.1
 ## Requiered Images for Docker-Deployment
 -->
 
-## Deploy Processes
+## Step 1: Deploy Processes
 Three processes have to be deployed in DSF for the dsf-plugin-transit-dmu to work.
 1. [mii-process-data-sharing](https://github.com/medizininformatik-initiative/mii-process-data-sharing)<br>
    Needed is the "Data-Sharing: Merge Process" for a DMS
@@ -263,6 +263,10 @@ Three processes have to be deployed in DSF for the dsf-plugin-transit-dmu to wor
 3. [dsf-plugin-transit-dmu](https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu)
 
 All Process-jar-Files have to be deployed to the `/opt/bpe/process` folder in DSF
+
+## Step 2: DSF Configuration for Processes
+More information regarding the configuration can be found [here](Process-Transit-DMU-Configuration-v1.0.0.2).
+
 
 ## Test Processes
 The documentation describing the steps required for testing the process is not yet available, but a link to it will be provided here once it becomes available.
