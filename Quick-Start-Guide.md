@@ -15,7 +15,7 @@ Three processes have to be deployed in DSF for the dsf-plugin-transit-dmu to wor
 2. [dsf-plugin-transit-fhirstorecontroller](https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller)
 3. [dsf-plugin-transit-dmu](https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu)
 
-All Process-jar-Files have to be deployed to the `/opt/bpe/process` folder in DSF
+All Process-jar-Files have to be deployed to the `/opt/bpe/process` folder in DSF-BPE
 
 ## Step 2: DSF Configuration for Processes
 More information regarding the configuration can be found [here](Process-Transit-DMU-Configuration-v1.0.0.2).
