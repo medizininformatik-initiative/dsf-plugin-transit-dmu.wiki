@@ -2,7 +2,7 @@
 
 # Quick Start Guide
 
-## Requiered Pods for Kubernetes-Deployment
+## Prerequisites
 ### DSF (2.1)<br>
 
 <!--
