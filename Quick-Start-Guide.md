@@ -76,5 +76,108 @@ The following lines must be added to the environment variables in the docker-com
 ```
 </details>
 
-## Step 3: Test Processes
+## Step 3: Set up Helm Charts (Kubernetes only)
+The dsf-plugin-transit-dmu modifies the repository, which contains the Kuberntes Helm Charts, to create archive-servers for projects. This requires a specific structure of said Helm Charts since the paths can not be configured at this time. In case a different structe is needed or preferred the method "setUpGit()" in the class "de.fraunhofer.isst.health.transit.service.merge.CreateArchiveStore" must be modified.
+
+Default structure:
+
+```text
+dmu-argocd-charts                           # Project
+├── development                             # folder with same name as the branch
+   └── dmu                                  # Folder for dmu helm-charts
+   │  ├── charts                            # Folder where helm-charts of archives will we created
+   │  ├── templates                         # Folder with templates
+   │     └── archives                       # Folder for archive templates
+   │        └── file-storage-cm.yaml        # ConfigMap for archives
+   └── Chart.yaml                           # Metadaten des Charts
+```
+
+<details>
+<summary>file-storage-cm.yaml</summary>
+
+```
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: "nginx-archives-configmap"
+data:
+  default.conf: |
+    limit_req_zone $binary_remote_addr zone=one:10m rate=1r/s;
+    limit_conn_zone $binary_remote_addr zone=addr:50m;
+    
+    server {
+        listen       80;
+        listen  [::]:80;
+        server_name  localhost;
+    
+        server_tokens off;
+
+        client_max_body_size 700m;
+        connection_pool_size 256;
+        client_body_buffer_size 1024k;
+        client_header_buffer_size 8k;
+    
+        limit_rate 0;
+        limit_req zone=one burst=5;
+        
+        error_page   500 502 503 504  /50x.html;
+        location = /50x.html {
+            root   /usr/share/nginx/html;
+        }
+    
+        location ~ "/upl/([0-9a-zA-Z-./_]*)$" {
+                alias /usr/share/nginx/html/$1;
+                client_body_temp_path /tmp/upl_tmp;
+                dav_methods PUT MKCOL COPY MOVE;
+                create_full_put_path on;
+                dav_access group:rw all:rw;
+                client_max_body_size 0;
+                proxy_buffering off;
+                sendfile on;
+                tcp_nopush on;
+        }
+        location ~ "/dl/([0-9a-zA-Z-./_]*)$" {
+            set ${DOLLAR}filename $1;
+            alias   /usr/share/nginx/html/$1;
+            sendfile            on;
+            sendfile_max_chunk  1m;
+            tcp_nopush          on;
+            tcp_nodelay         on;
+            add_header Content-disposition "attachment; filename=$1";
+        }
+        location = /health {
+            access_log off;
+            add_header 'Content-Type' 'application/json';
+            return 200 '{"status":"UP"}';
+        }
+    }
+```
+
+</details>
+
+<details>
+<summary>Example: Chart.yaml</summary>
+<br>
+This is an example for the Chart.yaml with one created archive-server:
+
+```
+apiVersion: v2
+name: dmu
+description: A Helm chart for dmu
+type: application
+version: 1.0.0
+appVersion: 1.0.0
+
+dependencies:
+  - name: hapi-fhir-jpaserver
+    version: 0.17.0
+    repository: https://hapifhir.github.io/hapi-fhir-jpaserver-starter
+    alias: hapi-inbox
+  - name: archives-61312185-8271-4255-bb19-879bf4ff9a2f
+    version: 1.0.0
+```
+
+</details>
+
+## Step 4: Test Processes
 The documentation describing the steps required for testing the process is not yet available, but a link to it will be provided here once it becomes available.
