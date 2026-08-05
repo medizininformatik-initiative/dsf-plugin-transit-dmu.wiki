@@ -84,9 +84,9 @@ Default structure:
 ```text
 dmu-argocd-charts                           # Project
 └── development                             # folder with same name as the branch
-   └── dmu                                  # Folder for dmu helm-charts
+   ├── dmu                                  # Folder for dmu helm-charts
    │  ├── charts                            # Folder where helm-charts of archives will we created
-   │  ├── templates                         # Folder with templates
+   │  └── templates                         # Folder with templates
    │     └── archives                       # Folder for archive templates
    │        └── file-storage-cm.yaml        # ConfigMap for archives
    └── Chart.yaml                           # Metadaten des Charts
