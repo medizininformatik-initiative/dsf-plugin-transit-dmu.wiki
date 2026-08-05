@@ -83,7 +83,7 @@ Default structure:
 
 ```text
 dmu-argocd-charts                           # Project
-├── development                             # folder with same name as the branch
+└── development                             # folder with same name as the branch
    └── dmu                                  # Folder for dmu helm-charts
    │  ├── charts                            # Folder where helm-charts of archives will we created
    │  ├── templates                         # Folder with templates
