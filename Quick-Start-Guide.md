@@ -77,7 +77,7 @@ The following lines must be added to the environment variables in the docker-com
 </details>
 
 ## Step 3: Set up Helm Charts (Kubernetes only)
-The dsf-plugin-transit-dmu modifies the repository, which contains the Kuberntes Helm Charts, to create archive-servers for projects. This requires a specific structure of said Helm Charts since the paths can not be configured at this time. In case a different structe is needed or preferred the method "setUpGit()" in the class "de.fraunhofer.isst.health.transit.service.merge.CreateArchiveStore" must be modified.
+The **dsf-plugin-transit-dmu** modifies the repository containing the Kubernetes Helm charts to create archive servers for projects. This process relies on a predefined Helm chart directory structure, as the required paths are currently hardcoded and cannot be configured. If a different directory layout is required or preferred, the `setUpGit()` method in the `de.fraunhofer.isst.health.transit.service.merge.CreateArchiveStore` class must be adapted accordingly.
 
 Default structure:
 
