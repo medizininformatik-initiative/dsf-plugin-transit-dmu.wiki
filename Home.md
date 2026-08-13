@@ -2,6 +2,7 @@
 
 ## Guides
 - [Quick Start Guide](Quick-Start-Guide)
+- [Guide for internal testing](Guide-for-internal-testing)
 
 ## v1.0.0.2 (DSF v2.1)
 
