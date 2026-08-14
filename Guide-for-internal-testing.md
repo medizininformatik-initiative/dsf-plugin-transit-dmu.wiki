@@ -893,7 +893,11 @@ Once Kubernetes synchronises with these Helm charts, a new pod containing the FH
 <summary>Docker</summary>
 
 <br>
-PLACEHOLDER
+The `dsf-plugin-transit-fhirstorecontroller` will create a `QuestionnaireResponse` for the Questionnaire `http://datamanagementunit.eu/fhir/QuestionnaireResponse/confirm-store-url | 1.0` in the DSF-FHIR server.
+A FHIR-Server has to be manually deployed in your testing environment before the `QuestionnaireResponse`can be filled out.
+The `QuestionnaireResponse` can to be filled out manually via the DSF User Interface.
+To do this, open the DSF User Interface and display the `QuestionnaireResponses` sorted by lastUpdated or open the following URL `[FHIR-Base]/QuestionnaireResponse?_sort=-_lastUpdated`.
+Select the right `QuestionnaireResponse` and fill out the field for the project identifier and the FHIR-Store URL. The FHIR-Store URL is the URL of the manually deployed FHIR-Server.
 
 </details>
 
@@ -2748,7 +2752,11 @@ Once Kubernetes synchronises with these Helm charts, a new pod containing the ar
 <summary>Docker</summary>
 
 <br>
-PLACEHOLDER
+The `dsf-plugin-transit-dmu` will create a `QuestionnaireResponse` for the Questionnaire `http://datamanagementunit.eu/fhir/Questionnaire/confirm-archive-url | 1.0` in the DSF-FHIR server.
+A NGINX-Server has to be manually deployed in your testing environment before the `QuestionnaireResponse`can be filled out.
+The `QuestionnaireResponse` can to be filled out manually via the DSF User Interface.
+To do this, open the DSF User Interface and display the `QuestionnaireResponses` sorted by lastUpdated or open the following URL `[FHIR-Base]/QuestionnaireResponse?_sort=-_lastUpdated`.
+Select the right `QuestionnaireResponse` and fill out the field for the project identifier and the archive server url.
 
 </details>
 
