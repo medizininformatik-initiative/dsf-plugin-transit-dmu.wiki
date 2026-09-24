@@ -1,7 +1,7 @@
 # MII Process Transit Dmu
 
 ## Architecture
-- [Architecture](Architecture.md)
+- [Architecture](Architecture)
 
 ## Guides
 - [Quick Start Guide](Quick-Start-Guide)
