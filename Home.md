@@ -1,11 +1,7 @@
 # MII Process Transit Dmu
 
-## Transit Architecture
-
-<picture>
-  <source srcset="figures/architecture.png">
-  <img alt="Transit Architecture" src="figures/architecture.png">
-</picture>
+## Architecture
+- [Architecture](Architecture.md)
 
 ## Guides
 - [Quick Start Guide](Quick-Start-Guide)
