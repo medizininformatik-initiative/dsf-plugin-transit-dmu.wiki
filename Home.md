@@ -3,8 +3,8 @@
 ## Transit Architecture
 
 <picture>
-  <source srcset="figures/Transit-Architecture-Components.jpg">
-  <img alt="Transit Architecture" src="figures/Transit-Architecture-Components.jpg">
+  <source srcset="figures/architecture.png">
+  <img alt="Transit Architecture" src="figures/architecture.png">
 </picture>
 
 ## Guides
