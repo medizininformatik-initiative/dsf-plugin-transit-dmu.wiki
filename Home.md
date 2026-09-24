@@ -1,5 +1,12 @@
 # MII Process Transit Dmu
 
+## Transit Architecture
+
+<picture>
+  <source srcset="figures/Transit-Architecture-Components.jpg">
+  <img alt="Transit Architecture" src="figures/Transit-Architecture-Components.jpg">
+</picture>
+
 ## Guides
 - [Quick Start Guide](Quick-Start-Guide)
 - [Guide for internal testing](Guide-for-internal-testing)
